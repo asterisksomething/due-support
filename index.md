@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Due Something
-description: Until It’s Done — Planner with Persistent Alerts
+description: Planner with Persistent Alerts - Until It’s Done
 ---
 
 # Support
