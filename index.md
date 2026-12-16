@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Due Something
-description: Pokes to Remind — For Tasks You Can't Forget
+description: Until It’s Done — Planner with Persistent Alerts
 ---
 
 # Support
@@ -15,6 +15,7 @@ description: Pokes to Remind — For Tasks You Can't Forget
 - Start at **Settings → Notifications → Notification Status** in the app. It tells you what's scheduled and, if the system won't show Due Something's alerts, exactly what's stopping them — with a button that takes you to the setting that fixes it. A warning triangle appears on the row when that's the case, so you don't have to go looking. See _How do I check my notifications are working?_
 - Or go to **Settings → Due Something → Notifications** on your device and make sure notifications are allowed.
 - A task needs a due date to alert. Tasks with a date but no time alert at your **Default Due Time** (set in the app's Settings — 8:00 AM unless you've changed it).
+- Several tasks due the same day with no time all alert together at that time, unless you spread them out: **Settings → Notifications → Stagger Notifications** sends the first at your Default Due Time and each one after it 1, 3, 5, or 10 minutes later, oldest task first. Each task's row shows the time it will alert. Tasks with a time of their own aren't moved.
 - Focus modes can silence alerts. By default Due Something's alerts are time-sensitive and break through Focus — you can restrict that to only **Emergent** tasks in the app's Settings.
 - iOS limits how many alerts an app can schedule ahead, so opening the app now and then keeps the queue topped up. Due Something also refreshes in the background when iOS allows it — if **Background App Refresh** is switched off for Due Something, or Low Power Mode is on, the alerts already scheduled still arrive but no new ones are added until you open the app. Notification Status tells you when that's what's happening.
 - If a task is waiting for a place (see _Can I snooze a task until I get somewhere?_), its alerts are paused until you get there or its safety net runs out.
@@ -111,6 +112,12 @@ This is different from **Snooze Location** above, where a task has no due moment
 
 If the system won't show alerts at all — notifications turned off, never allowed, delivered quietly, or allowed with **Banners** and the **Lock Screen** switched off — a warning at the top of that screen says which, and takes you to the setting that fixes it.
 
+### Can I be notified when someone changes a shared list?
+
+Yes. Mark the list as shared: turn on **Shared List** in its List Info, or in **Settings → Tasks & Lists → Shared Lists**, which lists all your lists. Then choose at the top of that page what you want to hear about: **New Tasks**, **Edited**, **Deleted**, and **Completed**. All four are on to start.
+
+Due Something checks when you open the app and from time to time in the background, so these come within a few minutes rather than instantly. Several changes at once come as one notification per list. Changes you make yourself in Due Something, on any of your devices, don't notify you; changes you make in Apple's Reminders app can't be told apart from other people's, so they do. Turning on Shared List also switches off Fetch Link Titles for that list, so other people's tasks stay as they wrote them.
+
 ### If I travel, do my alerts move?
 
 A task with a time doesn't move. Due at 3:00 PM means that exact moment wherever you are, so flying somewhere doesn't shift it forward or back by the time difference.
@@ -184,6 +191,14 @@ The list stays live while the editor is open — you can scroll it to find what 
 
 If the first task can't be saved — an empty title, a permission still to grant, or a conflict to review — it stays open so nothing is lost. A task you haven't changed, or one in a list you can only read, switches without writing anything.
 
+### Can I put a new task aside while I check something?
+
+Yes. On iPhone and iPad, swipe New Task down (or tap **X** and choose **Minimize**) and it shrinks into a small bar at the bottom of the screen with its title. Look through your lists, then tap the bar and it opens again exactly as you left it. To throw it away, tap **✕** on the bar or swipe the bar sideways; either way it asks first.
+
+You can minimize several. They stack on top of each other like a rolodex; swipe up or down on the stack to flip through them. They stay on your device, even after you close the app, until you save or discard them. An empty New Task just closes.
+
+On a Mac, New Task opens in its own window, so you can drag it wherever you like and keep using your lists behind it.
+
 ### How do I attach a photo or document to a task?
 
 Tap the paperclip next to the Notes field in the task editor — you can take a photo, scan a document, pick from your photo library, choose a file, or make a drawing. Taking photos or scanning needs camera permission (**Settings → Due Something → Camera**). Picking from your library uses Apple's photo picker, which only shares the photos you select — Due Something never sees your library. Files up to 25 MB can be attached. Tap an attachment to view it full-screen or mark it up. A task with attachments shows a small paperclip in its row, with a count when there's more than one. To see the attachments themselves, turn on **Settings → Look & Feel → List View → Show Attachment Previews**: a thumbnail appears at the right of the task, with up to two more stacked behind it when there are several.
@@ -215,7 +230,7 @@ All of it is under **Settings → Mac Only**:
 
 ### Can I narrow down what a list shows?
 
-Yes, in any of them. Open the options menu (the **…** button) and choose **Filter**. Switch on the marks you want to see — **Repeating Task**, **Calendar**, **Links**, **Flagged**, **Emergent**, **Location**, or **Alarm** — and the list updates behind as you go; the menu stays open while you pick. Pick more than one to widen the net. While any filter is on, a filter button sits beside **…** so you can change them in one tap. **Clear All** turns them all off and puts the button away (it reads **Close** when none are on). On a Mac, **Filter** is a submenu that closes after each pick. Each matches the mark shown on a task's row, so what you filter by is what you can see.
+Yes, in any of them. Open the options menu (the **…** button) and choose **Filter by Tags**. Switch on the tags you want to see — the default ones (**Alarm**, **Emergent**, **Flagged**, **Location**, **Repeating Task**, **Calendar**, **Links**, **Attachments**) and any of your own — and the list updates behind as you go; the menu stays open while you pick. Pick more than one to widen the net. While any filter is on, a filter button sits beside **…** so you can change them in one tap. **Clear All** turns them all off and puts the button away (it reads **Close** when none are on). On a Mac, **Filter by Tags** is a submenu that closes after each pick. Each matches the tag shown on a task's row, so what you filter by is what you can see. A tag switched off in Settings → Tasks & Lists → Tags isn't offered here.
 
 This works in Agenda, in any of your own lists, in All, in Completed, and in Recently Deleted. Deleted tasks are matched on what was saved with them when they were deleted, and past completions in Completed on the marks the task had when it was completed. Completions from before version 1.4 only match **Repeating Task**.
 
@@ -244,6 +259,8 @@ Yes. Open the options menu (the **…** button) in a list, in Agenda, or in Comp
 - **In any list, and in Agenda** — snooze (including Smart Presets, a location, or a new date and time), flag, mark Emergent, set a location alert, move to another list, share as a PDF, complete, or delete.
 - **In Completed and Recently Deleted** — restore or delete.
 
+The snooze button offers the same durations as a single task's snooze: your **Static** intervals or **Adaptive**'s suggestions, whichever **Settings → Snooze → Select Mode** is set to, with the Smart Presets and other options alongside.
+
 Snoozing a task that has no date gives it one — the time you snooze it to. Marking an undated task **Emergent** gives it the current date and time, since Emergent only means anything against a deadline. A task that already has a date keeps it.
 
 The bar shows five buttons at a time; if you have more than that turned on, slide it sideways to reach the rest.
@@ -264,7 +281,7 @@ While a row's swipe buttons are showing, the row is highlighted, so it's clear w
 
 ### Can I turn my calendar events into tasks?
 
-Yes, two ways. Go to **Settings → Calendar Connect → Import/Sync** and pick a calendar, then under **What to Import?** choose:
+Yes, two ways. Go to **Settings → Calendar Connect → Import or Sync** and pick a calendar, then under **What to Import?** choose:
 
 - **Import Select Events** — tick the events you want, choose which list they go to, and tap **Add**. Only those events become tasks, once; importing never changes your calendar.
 - **Sync Entire Calendar** — makes a list that keeps itself in step with the calendar. See _Can I keep a calendar in sync with a list?_
@@ -336,7 +353,7 @@ You can show only these tasks in any list — see _Can I narrow down what a list
 
 ### Can I put a task on my calendar?
 
-Yes. **Add to Calendar** in the task editor writes the task out as a calendar event, repeats included. **Settings → Calendar Connect → Default Event Duration** sets how long that event runs when the task has no end time. A task with no time of day becomes an all-day event.
+Yes. **Add to Calendar** in the task editor writes the task out as a calendar event, repeats included. **Settings → Calendar Connect → Add to Calendar Duration** sets how long that event runs when the task has no end time. A task with no time of day becomes an all-day event.
 
 ### Reminders aren't syncing across my devices
 
@@ -361,7 +378,7 @@ Your tasks and lists already sync through Apple Reminders. Due Something's own e
 - Calendar events a task has written for itself, through Add to Calendar
 - Attachments
 - List icons, list type icons, hidden lists, sort order, list order, and manual task order
-- Sublists — their names, icons, and order, which tasks are in each, and whether a list shows them as columns
+- Sublists — their names, icons, and order, which tasks are in each, and whether a list (or All) shows them as columns
 - Smart lists you've made, saved Multi-List layouts, list templates, and review reminders
 - Synced calendars' settings, and which event each task came from
 - Your history of completed tasks
@@ -383,6 +400,12 @@ Yes. Go to **Settings → iCloud Sync**.
 
 You can also switch Due Something off entirely under **Settings → \[Your Name\] → iCloud → Saved to iCloud** on iPhone and iPad, or **System Settings → \[Your Name\] → iCloud → Saved to iCloud** on the Mac. The app keeps working from its local data.
 
+### How do I put the settings back to how they started?
+
+At the bottom of the app's Settings, tap **Restore Defaults** and confirm. It resets the app's settings to their original defaults: list names, icons, and colors; the default view; what the sidebar shows; hidden lists and list order; the default list; the default due time; notification and snooze settings; and sort preferences.
+
+Your reminder lists and tasks aren't touched. To reset only which settings sync between your devices, use **Restore iCloud Sync Defaults** in **Settings → iCloud Sync** instead.
+
 ### A list shared with me is marked view only
 
 If someone shares a list with you as view only, Due Something shows its tasks with a lock next to the list name, and leaves the list out of the choices for new tasks. You can still change its tasks on your device, but those changes stay there — iCloud won't accept them for a list you can't edit — so the app warns you the first time. Ask the list's owner for edit access if you need to make changes that everyone sees.
@@ -400,11 +423,11 @@ The group at the very top of the sidebar, holding Agenda to begin with. Put the 
 
 ### Can I make a template out of a list?
 
-Yes. Choose **Create Template** from a list's options menu and it saves the list's name, color, icon, and the tasks in it — their titles, notes, links, priority, and flags. Dates, alarms, and locations aren't part of a template, since those belong to the occasion rather than the shape of the list.
+Yes. Choose **Create Template** from a list's options menu and it saves the list's name, color, icon, and the tasks in it — their titles, notes, links, priority, flags, and tags. Dates, alarms, and locations aren't part of a template, since those belong to the occasion rather than the shape of the list.
 
 To use one, start a new list and pick the template under **List Type**; the tasks arrive with it.
 
-Manage them in **Settings → Tasks & Lists → List Templates**. You can rename a template's tasks, add and remove them, drag them into a different order, and duplicate one. Templates sync across your devices.
+Manage them in **Settings → Tasks & Lists → List Templates**. You can rename a template's tasks, add and remove them, drag them into a different order, change their tags (the tag button beside a task, or type # and a tag's name in its title), and duplicate one. Templates sync across your devices.
 
 A template is a snapshot, not a link — changing the list it came from doesn't change the template, and using a template doesn't tie the new list to it.
 
@@ -455,6 +478,7 @@ Tap **Edit Rules** to say what it should show:
 - **Due Date** — overdue, today, the next 7 or 30 days, anything with a date, or anything without one.
 - **Task Status** — incomplete tasks, completed ones, or either.
 - **Flagged**, **Emergent**, **Repeating**, **Location**, **Alarm**, and **Calendar Association** — the same marks you can filter any list by.
+- **Tags** — pick one or more tags (your own or the default ones), and whether a task needs **any** of them or **all** of them.
 
 Choose whether a task has to match **every** rule or just **any** of them. You can also give it an icon and a color, sort it by due date or title, hide its header, and pick which real list new tasks added from it should go to.
 
@@ -484,13 +508,26 @@ Yes. In a list (or a Smart List you've made) with sublists, open the options men
 
 - On iPhone, iPhone Duo held upright, and in Multi-List, each column fills the screen with the next one peeking in from the side. On iPad, Duo turned sideways, and the Mac, the columns sit side by side.
 - **Move a task to another sublist** by dragging it into that column. A line shows exactly where it will land — above a task, between two, or below the last — and an empty column lights up while the task is over it. Dropping on a column's name puts the task at the end of that column. Drag it into the main list's column to take it out of its sublist.
-- **Reorder the columns** by pressing and holding a column's name, then dragging it (on the Mac, just drag the name). The main list's column can move too. Columns follow the sublists' own order, so moving one moves that sublist in the normal view as well.
+- **Reorder the columns** by pressing and holding a column's name until it lifts, then dragging it (on the Mac, just drag the name). The main list's column can move too. Columns follow the sublists' own order, so moving one moves that sublist in the normal view as well.
 - Dropping a task at a particular spot switches the list to **Manual** sort, as dragging in the normal view does. In a Smart List, a drop only changes which sublist the task is in.
+- Choosing **Sort By → Manual** shows grab handles on every task, as in a normal list; drag a task by its handle up and down its column or into another one, then tap the checkmark when you're done.
 - Completed tasks sit at the bottom of their column.
 - **Swiping**: a sideways swipe that starts on a task opens its swipe actions, as in any list. To scroll across the columns, swipe on a column's name, between columns, or below the tasks — or use two fingers anywhere. Tap a column that's partly off screen to bring it into view.
 - **Tapping a task** opens it as usual, and its column slides over so you can still see it beside the editor.
 
 While columns are showing, the same menu item reads **Hide Columns**, which puts the list back to normal. The choice is remembered for each list and syncs across your devices.
+
+### Can I see All with each list as a column?
+
+Yes. In **All**, open the options menu (the **…** button) and choose **View as Columns**. Each of your lists becomes a column, in the same order as the lists drawer, with its icon and colour at the top:
+
+- **Move a task to another list** by dragging it into that list's column. It lands where you drop it, and that list switches to **Manual** sort so the spot sticks (a list synced with a calendar keeps its date order instead). While filters are on, a drop only moves the task to that list.
+- **Every list has a column**, even one with no tasks, so you can drop into it. While filters are on, lists with no matching tasks hide.
+- **Reorder your lists** by pressing and holding a column's name until it lifts, then dragging it (on the Mac, just drag the name). This is your lists' own order, so the lists drawer changes to match.
+- View-only shared lists show their tasks but don't take drops.
+- Tasks in a sublist show the sublist's name under the title, as in All's usual view.
+
+**Hide Columns** in the same menu goes back to All's usual sections. The choice syncs across your devices.
 
 ### Can I drag tasks to reorder or move them?
 
@@ -517,7 +554,7 @@ While you're editing:
 
 - **＋ Divider** adds a divider line, so you can group lists — up to five. Drag one where you want it, or remove it from its row.
 - A **New Lists Go Here** marker shows where lists you create from now on will appear. Drag it to wherever suits you.
-- The Settings button becomes **Show/Hide Lists**, for choosing which lists and smart lists the drawer shows at all.
+- The Settings button becomes **Hide or Show Lists**, for choosing which lists and smart lists the drawer shows at all.
 
 ### How do I make a new list on iPad?
 
@@ -653,7 +690,8 @@ Yes, in every pose.
 - **Unfolded** — the full inner display, with Multi-List available in both landscape and portrait.
 - **Bent in landscape** — open a task or a list and its editor appears on the far half, with the list you were in on the near one, so you can see both.
 - **The front display**, and **a single half** of the unfolded screen, both work as an ordinary iPhone would.
-- The lists drawer opens from the left, and swiping from the edge opens it, the same as on any other iPhone.
+- The lists drawer opens from the left, and swiping from the edge opens it, the same as on any other iPhone. With the app on the left half of the unfolded screen, swipe from the side toolbar.
+- On the front display, a Live Activity shares the side toolbar with the buttons. If New Task, or another screen you type in, runs out of room there while the keyboard is up, its **X** moves up beside the camera and the checkmark stays in the side toolbar, until the Live Activity ends.
 
 Folding to a screen too small for two lists keeps the one you were working in and closes the other. Unfold again and you can reopen it, or use a saved layout.
 
@@ -663,7 +701,7 @@ Yes. Your open tasks appear in iPhone and Mac search. Tapping a result opens it 
 
 ### Can I add tasks from other apps?
 
-Yes — share a webpage, selected text, a photo, or a file from any app and choose **Due Something** in the share sheet. The page's title becomes the task title, the link is saved in the notes, a shared photo or file becomes an attachment, and any date in shared text is picked up automatically. Share a list and each line can become its own task, without its bullets or numbers.
+Yes — share a webpage, selected text, a photo, or a file from any app and choose **Due Something** in the share sheet. The page's title becomes the task title, the link is saved in the notes, a shared photo or file becomes an attachment, and any date in shared text is picked up automatically. Share a list and each line can become its own task, without its bullets or numbers. Type # and a tag's name in a title to tag the task, with your tags suggested as you type; hashtags that were already in the shared text stay as text.
 
 ### Can I drag something in from another app?
 
@@ -679,6 +717,17 @@ The task opens in the editor with everything filled in, so **nothing is saved un
 Files are limited to 25 MB each, and one drop can carry up to 20 items and 100 MB in total. If something in the drop can't be read, the whole import stops and tells you, rather than quietly leaving part of it out.
 
 Read-only lists don't accept drops.
+
+### What are tags?
+
+The small icons after a task's title are tags. Due Something has eight **default tags** that a task gets by itself: **Alarm**, **Emergent**, **Flagged**, **Location**, **Repeating Task**, **Calendar**, **Links**, and **Attachments**. You can also make your own.
+
+- **Settings → Tasks & Lists → Tags** lists them all. Tap a tag to change its icon and colour (a default tag has **Reset to Default**). Switch one off to hide it on tasks and in **Filter by Tags**; tasks keep it. The icons here follow **Settings → Look & Feel → List Icon** (Colored Icon, Circle, or Square), as your lists do. Under **My Tags**, tap **New Tag** to make one, drag to reorder, and swipe to delete (it comes off every task).
+- **Adding tags to a task**: in the task's **Tags** row (above **Flag**), pick as many as you like, or make a new one with **New Tag…**. In a list that's shared with you as view only, you can still change a task's tags.
+- **Typing them**: in a new task's title (in the app or the share sheet), type **#** and a name, like "Pick up parcel #errands". As you type, your matching tags appear under the title; tap one to finish it, or **Create** to make a new one. When the task is saved the tag leaves the title and shows as its icon. A name that isn't a tag yet becomes one, with an icon picked to suit its name where one fits (a cart for #groceries, a briefcase for #work) and a colour of its own; change either in Tags. Tap the **✕** on a tag's chip to keep that word as text. Names are matched loosely, so #homeoffice finds "Home Office". A tag has to start with a letter, so "#2" stays as text.
+- **Where they show**: after a task's title, in its icon and colour, after the default tags. **Filter by Tags** in any list's menu lists every tag that's on, and **Smart Lists** can use them (see _Can I make my own Smart List?_).
+
+Your tags sync with iCloud. They don't appear in Apple Reminders, which doesn't let other apps read or add tags.
 
 ### Can I add several tasks at once?
 
