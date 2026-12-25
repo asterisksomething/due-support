@@ -114,9 +114,19 @@ If the system won't show alerts at all — notifications turned off, never allow
 
 ### Can I be notified when someone changes a shared list?
 
-Yes. Mark the list as shared: turn on **Shared List** in its List Info, or in **Settings → Tasks & Lists → Shared Lists**, which lists all your lists. Then choose at the top of that page what you want to hear about: **New Tasks**, **Edited**, **Deleted**, and **Completed**. All four are on to start.
+Yes. Mark the list as shared: turn on **Shared List** in its List Info, or in **Settings → List: Tasks & Events → Shared Lists**, which lists all your lists. Then choose at the top of that page what you want to hear about: **New Tasks & Events**, **Edited**, **Deleted**, and **Completed**. All four are on to start.
 
-Due Something checks when you open the app and from time to time in the background, so these come within a few minutes rather than instantly. Several changes at once come as one notification per list. Changes you make yourself in Due Something, on any of your devices, don't notify you; changes you make in Apple's Reminders app can't be told apart from other people's, so they do. Turning on Shared List also switches off Fetch Link Titles for that list, so other people's tasks stay as they wrote them.
+It works for a calendar you share too: turn it on in the calendar's settings, and you'll hear when someone adds, changes or deletes an event. Your phone can't tell apps which calendars are shared, so you mark them yourself.
+
+Due Something checks when you open the app and from time to time in the background, so these come within a few minutes rather than instantly. Several changes at once come as one notification per list. Changes you make yourself in Due Something, on any of your devices, don't notify you; changes you make in Apple's Reminders or Calendar apps can't be told apart from other people's, so they do. Turning on Shared List also switches off Fetch Link Titles for that list, so other people's tasks stay as they wrote them. Lists synced from a calendar never fetch link titles: their titles come from Calendar.
+
+### Can I keep a list's tasks without being notified?
+
+Yes. Open the list's **List Info** and, under **Notifications & Review**, set **Notifications** to **Mute**. Its tasks still show in the list and the calendar, and still show as overdue and count toward the app icon badge, but they don't alert you. Tasks marked **Emergent** still alert.
+
+**Duration** sets how long: **Always** keeps the list muted until you change it, or pick a time, from minutes to months, after which it turns itself back on. Tasks that came due while it was muted alert when the mute ends.
+
+A calendar's list has its alert choices in the same place: **Default** follows **Calendar Defaults**, **At Time of Event** and **Notify Earlier** are for this calendar alone, and **Mute** works as above. Events that show as events never alert in Due Something; only Calendar alerts you about them.
 
 ### If I travel, do my alerts move?
 
@@ -126,11 +136,15 @@ Tasks with a date but no time work the other way, because your **Default Due Tim
 
 ### What is the Daily Briefing?
 
-One notification each morning at your Default Due Time listing the tasks due that day and how many are overdue. It's skipped on days when nothing is due or overdue. Turn it off in **Settings → Notifications → Daily Briefing**.
+One notification each morning at your Default Due Time with the day's tasks and events, and how many tasks are overdue. It's skipped on days with nothing planned and nothing overdue. Turn it off in **Settings → Notifications → Daily Briefing**.
+
+Tap it to see your day in order: overdue tasks first, then all-day items, then everything with a time. Tap a task or event for its details, check a task off with its circle, tap **Snooze** to give it a new date or time, or tap **Make Task** to turn an event into a task. You can also open it any time from the **•••** menu in **Agenda**.
+
+It follows the lists and calendars you show in Agenda. Muted lists are left out of the notification but still show in the briefing.
 
 ### Where does tapping a notification take me?
 
-To **Agenda**, with the task near the top. Tapping the body of an alert never completes or changes anything — use the notification's own buttons to snooze or complete.
+To **Agenda**, with the task near the top. The Daily Briefing opens its own sheet with the day's tasks and events. Tapping the body of an alert never completes or changes anything — use the notification's own buttons to snooze or complete.
 
 ### What does the number on the app icon count?
 
@@ -139,8 +153,9 @@ Your choice, in **Settings → Look & Feel → Icon Badge**:
 - **Overdue** — tasks whose time has passed. This is the default.
 - **Due Today** — everything due today, whether or not its time has come.
 - **All Scheduled** — every task with a due date, however far off.
+- **Today's Date** — the day of the month, like a calendar. It changes at midnight by itself; if you haven't opened the app for a week, open it once to bring the date up to date.
 
-All three rise and fall as you add and complete tasks. A task waiting on a place isn't counted by any of them, because it has no due moment until the place wakes it.
+The first three rise and fall as you add and complete tasks. A task waiting on a place isn't counted by any of them, because it has no due moment until the place wakes it.
 
 ### Can I use Due Something in light or dark mode?
 
@@ -163,12 +178,17 @@ Yes — **Settings → Look & Feel → App Icon**. Besides the default there are
 
 They mark what kind of list it is, in the lists drawer (and the Mac sidebar):
 
-- **Calendar** — a list synced with a calendar
+- **Calendar** — a calendar's list
 - **Gears** — a smart list
+- **Two panes** — a Multi-List
 - **Two people** — a list you've marked **Shared List** in its List Info
-- **Lock** — a list shared with you as view only
+- **Lock** — a list shared with you as view only, or the list of a read-only calendar (birthdays, holidays, subscriptions)
 
-Turn a list's badge on or off with **List Type Icon** in its List Info (it only appears when the list has a badge to show). It starts on for synced calendars and view-only lists, and turning on Shared List turns it on; for the rest it starts off.
+A list can be more than one of these, such as a calendar you share. Its List Info shows them all under the name, in **List Type**, with the one on its icon highlighted. Due Something picks one for you: view only first, then shared, then calendar. Tap another to show that one instead, or **Off** for no badge. Your choice syncs to your other devices.
+
+### Can I change the color of the task circles?
+
+Yes. In **Settings → Look & Feel → List View**, **Task Circles** is **List Color** (each circle takes its list's color) or **Gray**.
 
 ### Can I change Agenda's icon?
 
@@ -199,6 +219,10 @@ You can minimize several. They stack on top of each other like a rolodex; swipe 
 
 On a Mac, New Task opens in its own window, so you can drag it wherever you like and keep using your lists behind it.
 
+### Why don't my notes show in the list?
+
+Since 1.8, lists show just each task's title and details, without its notes, so they stay easy to scan. To show the notes (and the links in them) under each title again, turn on **Settings → Look & Feel → List View → Show Notes**. A task's notes are always in its editor, and a task with a link still shows the link icon by its title.
+
 ### How do I attach a photo or document to a task?
 
 Tap the paperclip next to the Notes field in the task editor — you can take a photo, scan a document, pick from your photo library, choose a file, or make a drawing. Taking photos or scanning needs camera permission (**Settings → Due Something → Camera**). Picking from your library uses Apple's photo picker, which only shares the photos you select — Due Something never sees your library. Files up to 25 MB can be attached. Tap an attachment to view it full-screen or mark it up. A task with attachments shows a small paperclip in its row, with a count when there's more than one. To see the attachments themselves, turn on **Settings → Look & Feel → List View → Show Attachment Previews**: a thumbnail appears at the right of the task, with up to two more stacked behind it when there are several.
@@ -219,7 +243,11 @@ You can do it for several tasks at once too: select them in a list, tap the shar
 
 ### What is the Mac menu bar item?
 
-A small panel that lives in your menu bar, so Due Something is one click away without switching apps. The icon shows your overdue count, and clicking it opens Agenda in miniature — the same grouping, with snooze and complete on each task, and a field at the top for adding one. A task you complete there stays crossed out for a few seconds, as it does in Agenda, so you can uncheck it.
+A small panel that lives in your menu bar, so Due Something is one click away without switching apps. The icon shows your overdue count, and clicking it opens Agenda in miniature — the same grouping, with your events among the tasks (click one to open it in the app), snooze and complete on each task, and a field at the top for adding a task or an event. A task you complete there stays crossed out for a few seconds, as it does in Agenda, so you can uncheck it.
+
+Once a calendar is switched on, type an event in the field as you'd say it — "Lunch with Sam Friday 1–2pm at Cafe Rio". A **Task | Event** slider appears under the field, already on the one it sounds like, with the time, the place and the calendar it's going to. Click the other one to change it, then press Return. An event needs a day: without one, New Event opens in the app so you can choose it.
+
+To show the calendar above your tasks, click **•••** and choose **Day**, **Week**, **Month** or **Year**. **Hide Calendar** in the same menu puts it away.
 
 All of it is under **Settings → Mac Only**:
 
@@ -230,7 +258,7 @@ All of it is under **Settings → Mac Only**:
 
 ### Can I narrow down what a list shows?
 
-Yes, in any of them. Open the options menu (the **…** button) and choose **Filter by Tags**. Switch on the tags you want to see — the default ones (**Alarm**, **Emergent**, **Flagged**, **Location**, **Repeating Task**, **Calendar**, **Links**, **Attachments**) and any of your own — and the list updates behind as you go; the menu stays open while you pick. Pick more than one to widen the net. While any filter is on, a filter button sits beside **…** so you can change them in one tap. **Clear All** turns them all off and puts the button away (it reads **Close** when none are on). On a Mac, **Filter by Tags** is a submenu that closes after each pick. Each matches the tag shown on a task's row, so what you filter by is what you can see. A tag switched off in Settings → Tasks & Lists → Tags isn't offered here.
+Yes, in any of them. Open the options menu (the **…** button) and choose **Filter by Tags**. Switch on the tags you want to see — the default ones (**Alarm**, **Emergent**, **Flagged**, **Location**, **Repeating Task**, **Calendar**, **Links**, **Attachments**, and **Reminder** if you've switched it on) and any of your own — and the list updates behind as you go; the menu stays open while you pick. Pick more than one to widen the net. While any filter is on, a filter button sits beside **…** so you can change them in one tap. **Clear All** turns them all off and puts the button away (it reads **Close** when none are on). On a Mac, **Filter by Tags** is a submenu that closes after each pick. Each matches the tag shown on a task's row, so what you filter by is what you can see. A tag switched off in Settings → List: Tasks & Events → Tags isn't offered here.
 
 This works in Agenda, in any of your own lists, in All, in Completed, and in Recently Deleted. Deleted tasks are matched on what was saved with them when they were deleted, and past completions in Completed on the marks the task had when it was completed. Completions from before version 1.4 only match **Repeating Task**.
 
@@ -265,7 +293,7 @@ Snoozing a task that has no date gives it one — the time you snooze it to. Mar
 
 The bar shows five buttons at a time; if you have more than that turned on, slide it sideways to reach the rest.
 
-Choose which buttons appear at all in **Settings → Tasks & Lists → Batch Select Options**. Turn one off and it leaves every bar that had it. With all of a list's buttons off, Select leaves that list's menu, since there'd be nothing to do with a selection.
+Choose which buttons appear at all in **Settings → List: Tasks & Events → Batch Select Options**. Turn one off and it leaves every bar that had it. With all of a list's buttons off, Select leaves that list's menu, since there'd be nothing to do with a selection.
 
 Tap **Edit** on that screen to drag the buttons into the order you want instead; the checkmark saves it. The order you set is used in every selection bar, whichever way round it's drawn.
 
@@ -273,46 +301,125 @@ Tap the **✕** on the bar to finish. On iPad and Mac, the sidebar button in the
 
 ### Can I change what swiping a task does?
 
-Yes — **Settings → Tasks & Lists → Swipe Actions**, or **Customize → Swipe Actions** in any list's options menu. Each direction has three positions, and you can put Complete, Flag, Emergent, Location, Snooze, Share, Move, or Delete in any of them, or leave a position empty. The one nearest the row's edge is what a full swipe does.
+Yes — **Settings → List: Tasks & Events → Swipe Actions**, or **Customize → Swipe Actions** in any list's options menu. Each direction has three positions, and you can put Complete, Flag, Emergent, Location, Snooze, Share, Duplicate, Move, or Delete in any of them, or leave a position empty. The one nearest the row's edge is what a full swipe does.
 
 **Completed** and **Recently Deleted** have their own swipes, set on the same screen: two positions each way, each one **Delete**, **Restore**, or empty. They start with Delete on one side and Restore on the other. A past completion can't be restored, so it only offers Delete.
 
 While a row's swipe buttons are showing, the row is highlighted, so it's clear which task they belong to.
 
-### Can I turn my calendar events into tasks?
+### Can I see my calendar's events with my tasks?
 
-Yes, two ways. Go to **Settings → Calendar Connect → Import or Sync** and pick a calendar, then under **What to Import?** choose:
+Yes. Go to **Settings → Calendar Connect → My Calendars** and switch the calendar on. Due Something makes a list named and coloured like it and asks how to show its events:
 
-- **Import Select Events** — tick the events you want, choose which list they go to, and tap **Add**. Only those events become tasks, once; importing never changes your calendar.
-- **Sync Entire Calendar** — makes a list that keeps itself in step with the calendar. See _Can I keep a calendar in sync with a list?_
+- **Show Events** shows them as events: in the calendar's list, in Agenda among your tasks, and in the calendar views. An event has a bar in the calendar's colour where a task has its circle. Nothing is copied into Reminders, and only Calendar alerts you. Events leave the list once they're over.
+- **Turn Events into Tasks** makes every event a task too, which alerts, can be snoozed and checked off, and shows in Apple's Reminders. See "How does syncing with a calendar work?" below.
 
-### Can I keep a calendar in sync with a list?
+Change your mind any time with **Turn Events into Tasks** in the calendar's settings (tap its name in My Calendars). Turning it off asks whether to **Keep as Tasks** or **Delete Tasks**; your events stay in Calendar either way.
 
-Yes — choose **Sync Entire Calendar** after picking the calendar. Set how far ahead to sync (3 months, 6 months, or a year), how often to refresh (daily, weekly, or monthly), and **Notify Earlier** if you want tasks due a little before their events. **Edit List Info** sets the new list's name, color, and icon. Then tap **Sync Calendar**.
+If you move an event to another calendar, a task you made from it follows it there. With Turn Events into Tasks, the old calendar's task goes to Recently Deleted, and the new calendar shows the event its own way.
 
-Each refresh adds new events, updates the titles, notes, links, and dates you haven't changed yourself, and moves tasks whose events were deleted to Recently Deleted. Your own edits to a task are kept. Refreshes happen when the app runs or gets background time after the interval you chose; use **Refresh Now** in the list's List Info to refresh straight away.
+Tap an event to see it, then the pencil to change it; the change goes straight to Calendar. Swipe it, or press and hold, to act on it (see _Can I change what swiping an event does?_). A task you add to the calendar's list yourself stays an ordinary task. Events also show in Agenda, All, the **Events** widget and on Apple Watch, and Siri includes them. In Apple's Reminders the list shows only its tasks.
 
-- **Repeating events** show one task at a time. Complete it and the next date appears. Deleting one asks **Delete This Occurrence** (the next one appears) or **Delete All Future** (the series stops until you use Restore Calendar).
-- **Tasks you add** to the list go to the calendar too when it's one you can write to, and editing or deleting them changes Calendar. For a repeating one, you're asked whether the change covers just this occurrence or all future ones. A read-only calendar's list keeps tasks you add only in Due Something.
-- **Restore Calendar**, also in List Info, resets imported tasks to match Calendar and brings back removed events within the sync window. Completed tasks and tasks you created yourself are kept.
-- **Show Calendar** in the list's menu adds the pull-down calendar, and the list is grouped by date.
-- **List Info** shows the synced calendar, when it last refreshed, and its settings. If a refresh fails or is waiting for you to confirm removals, a dot appears on the list's icon and a button beside its menu takes you there. Changing a setting refreshes the list a couple of seconds later. **Stop Syncing** either keeps the tasks as a normal list or deletes the list; Calendar is never changed either way.
+### Do calendars I switch on show on my other devices?
 
-As a safeguard, if a refresh would remove more than half of a list's tasks at once (at least 5), it asks first — **Remove** sends them to Recently Deleted, **Keep** leaves them as ordinary tasks. A device whose calendar is still downloading, such as a new iPhone, never removes anything on its own. Renaming the calendar in the Calendar app keeps it syncing.
+Yes, once each device can see the calendar. Switch a calendar on in one place and, with iCloud Sync on, Due Something switches it on everywhere. The first time, a new iPhone, iPad or Mac asks for access to your calendars; choose **Allow Full Access**. The calendar's account also has to be set up on that device, under the same name. If it's missing, add it in **System Settings → Internet Accounts** on the Mac, or in the Calendar settings on iPhone and iPad.
 
-The sync settings and which event each task came from sync through iCloud, so all your devices show the same tasks.
+### Can I change what swiping an event does?
 
-### Which calendars can I import from?
+Yes — **Settings → List: Tasks & Events → Swipe Actions**, then **Events** at the top. It works like the task swipes: three positions each way, and the one nearest the row's edge is what a full swipe does. **Show Action Title** there is for events only. Choose from:
 
-**Settings → Calendar Connect → My Calendars** lists every calendar on the device with a switch. Switch one off and it stays off the import screen. This choice is per-device, because calendars aren't identified the same way across devices.
+- **Make Task** opens New Task filled in from the event. Or have it make the task straight away: **Default Notify Earlier** uses the calendar's own setting, and **Custom Notify Time** sets how long before the event it alerts.
+- **Join Meeting** opens its Zoom, Meet, Teams or other meeting. It only shows on events that have one.
+- **Directions** opens your maps app. It only shows on events with a location.
+- **Share** makes a PDF of the event.
+- **Duplicate** puts copies on other days (see below).
+- **Move** puts the event in another calendar you've switched on. For a repeating event, only that one moves. An event with guests can only move within the same account, so nobody is left off it.
+- **Open in Calendar** and **Delete**, which asks first.
+
+Press and hold an event for the same choices.
+
+### Can I copy a task or event to other days?
+
+Yes. Open it and tap **Duplicate**, then tap every day you want a copy on and tap the checkmark. You can also choose **Duplicate** as a swipe in **Settings → List: Tasks & Events → Swipe Actions**.
+
+Each copy keeps the same time, list, notes, tags, attachments and alerts. Copies don't repeat, and an event's guests aren't invited to them. You can pick today or any later day.
+
+### How do I see or edit a task or event?
+
+Tap it. It opens laid out to read: its list and tags, when it is and how long until then, its notes with working links, and previews of its attachments. Tap the **pencil** to edit it, and the checkmark to save. **X** while editing goes back without saving, and asks first if you changed anything.
+
+If it has an online meeting (Zoom, Google Meet, Teams, Webex, FaceTime and others), there's a **Join** button, whether the link is in the notes, the location, or the event's link. If it has a street address or a place picked on the map, you'll see a map; tap it to open the place in your maps app. If people are invited, **Invitees** lists them with their answers; add or remove people in the Calendar app.
+
+### How do I turn an event into a task?
+
+Swipe the event right and tap **Make Task**, or tap the event and choose **Make Task**. New Task opens filled in, due when the event starts. Once saved, the task takes the event's place in the list. If the event moves or is renamed, the task follows, unless you've changed that part of the task yourself; if the event is deleted, the task goes to Recently Deleted. Completing or deleting the task never changes the event. For a repeating event, Make Task makes a task for that one date.
+
+### How do I turn a task into an event?
+
+If the task is in a calendar's list, tap it and choose **Make Event**; it's there while you're editing the task too, and any changes you've made are saved first. New Event opens filled in with the task's title, notes, link, date and time, repeat, and place. If the task has no date or time, choose them first, or turn on **All-Day**; you can't save until you do. Once saved, the event is in your calendar and the task moves to **Recently Deleted**. Events don't have flags, tags, attachments, or snoozing, so those stay with the deleted task.
+
+If the task is in another list, change its list to a calendar's list first. **Make Event** isn't there for calendars you can't add events to, or for calendars set to **Turn Events into Tasks**, where a task with a date is already an event.
+
+### Can I choose where new tasks and events go?
+
+Yes, in **Settings → List: Tasks & Events → Default Lists**. **New Tasks** can be any list, including a calendar's; **System Default** is the default list in the Reminders app. **New Events** can be any calendar you've switched on that takes new events; **Last Used** is the calendar you last added an event to. With a list open, a new task goes to that list, and with a calendar's own list open, so does a new event. You can always change it before you save.
+
+### Can I choose which lists show in Agenda or the calendar?
+
+Yes. Open Agenda's options menu (the **…** button) and choose **List Info**: **Agenda Lists** has a switch for each list, and **Settings → Calendar Connect → Calendar View** chooses the lists every calendar in the app shows, and whether the calendar in a list shows everything, dims the other lists, or shows that list only. All lists are on to start. A list you turn off still shows on its own, still alerts and still counts on the app icon's badge.
+
+### Can I hide shared lists in Agenda?
+
+Yes. Open Agenda's options menu (the **…** button) and choose **Hide Shared** to see your own schedule by itself. It leaves out every list and calendar with **Shared List** on, from Agenda, its calendar and its count. **Show Shared** brings them back. It's there once you've marked a list or calendar as shared, and each device remembers its own choice. Alerts, the app icon's badge, widgets, Apple Watch and Siri aren't affected.
+
+### How does syncing with a calendar work?
+
+With **Turn Events into Tasks** on, each event becomes a task kept in step with the calendar in both directions. Each refresh adds new events, updates the titles, notes, links and dates you haven't changed yourself, and moves tasks whose events were deleted to Recently Deleted. Refreshes happen when the app runs or gets background time after the interval you chose; use **Refresh Now** (under **Refresh Calendar** in the calendar's settings) to refresh straight away.
+
+- **Editing goes both ways.** Tap one of the calendar's tasks and it opens as **Edit Event**: change its title, notes, place, dates or repeat and the event in Calendar changes too. For a repeating event you're asked whether the change covers just this occurrence or all future ones.
+- **Deleting asks first.** Deleting an open task from a calendar deletes its event, so Due Something asks (**Delete This Occurrence** or **Delete All Future** for a repeating event). Completing a task never changes its event, and deleting a completed task leaves its event in Calendar.
+- **Repeating events** show one task at a time. Complete it and the next date appears.
+- **Read-only calendars** (birthdays, holidays, subscriptions, calendars shared with you as view-only) only sync into the app. Their events open as **View Event**: you can see everything, but changes can't be saved, since the event can't be changed in Calendar either.
+- **Restore Deleted Events** (read-only calendars only) brings back tasks you deleted or moved out of the list whose events are still in Calendar, within the sync window, and resets the others to match Calendar. Completed tasks are kept. Calendars you can edit don't need it: deleting a task there deletes its event too.
+- **Notify Earlier** makes an event's task come due a little before the event starts (the event itself doesn't move). Events you make in Due Something keep the alert you gave them.
+
+- **All-day events over several days** give one task by default. Set **Calendar Defaults → All-Day Events** to **Notify Daily** and checking off today's task brings tomorrow's, until the event is over.
+
+Switch a calendar off to choose **Keep as Normal List** or **Delete List**; your calendar is never changed either way.
+
+Tap a calendar's name for its own settings: how far ahead to sync, **New Events** (**Ask Me** or **Add Automatically**), how often to refresh, and, under **Notifications & Review**, **Notifications** — **Default** follows **Settings → Calendar Connect → Calendar Defaults** (which also sets what newly switched-on calendars start with), **At Time of Event** has tasks fall due when the event starts, **Notify Earlier** sets this calendar's own **Move Up Due Time By**, and **Mute** stops its alerts. To stop syncing a calendar, switch it off in **My Calendars**. Read-only calendars are under **Show Read-Only Calendars** and start with three months of events. A calendar with more than 500 events ahead asks before switching on.
+
+As a safeguard, if a refresh would remove more than half of a list's tasks at once (at least 5), it asks first — **Remove** sends them to Recently Deleted, **Keep** leaves them as ordinary tasks. A device whose calendar is still downloading, such as a new iPhone, never removes anything on its own. Renaming the calendar in the Calendar app keeps it syncing. The sync settings and which event each task came from sync through iCloud, so all your devices show the same tasks.
+
+### What happens when new events are added to a calendar?
+
+A calendar that shows its events just shows them. With **Turn Events into Tasks** on and **Ask Me** (the default), events added after the calendar was switched on wait for you. The list's button beside **…** shows **New Events**, and Agenda's shows every calendar's; tap it to see them by day and **Add** or **Skip** each one, or **Add All** / **Skip All**. You have a few seconds to **Undo**. Your answers apply on all your devices. A skipped event is asked about again only if it moves to another day or time. Events you make in Due Something are added without asking. Turn **Notify About New Events** on in Calendar Defaults for a notification when some arrive. Invitations you've declined, and cancelled events, never become tasks.
+
+### Can I add events?
+
+Yes. In **New Task**, slide to **Event** at the top. Type something like "Lunch with Sam Fri 1–2pm at Café Rio" and the day, times and place fill in. If you start typing an event in **New Task** — a time range, a time and a place, or something like "Dentist Tue 3pm" — a **Make Event** chip appears under the title; tap it to switch, keeping what you typed (✕ hides it). New Event offers **Make Task** the same way for things like "Buy milk". New Event works like a task: dictation, notes and links, a **Location** switch (set it on the map or pick one of your Saved Places), **All-Day**, **Starts** and **Ends**, **Repeat**, an **Alert** at the time of the event or at a **Custom** time, **Emergent**, **Custom Snooze**, tags, flag, and the calendar (one you've switched on in My Calendars). The event goes to that calendar. If the calendar shows its events as events, the **Alert** is Calendar's own and a **Make Task** switch also makes a task for it; with **Turn Events into Tasks** on, it becomes a task in the list by itself. Inviting people isn't available; add them in the Calendar app.
+
+To make an all-day event that runs several days, switch on **All-Day** and set **Ends** to its last day.
+
+Tap an event, in a list or in the calendar views, to change it with **Edit Event**.
+
+### Can I see my week as a timeline?
+
+Open the calendar and turn your iPhone sideways: the week shows hours down the left, events as blocks as long as they last, and tasks with a time as lines (red when overdue). A line across the week marks the time now, with a dot on today. An event that runs past midnight is cut square at midnight, and says when it ends on its last day. Swipe sideways to scroll through the days; tap the month in the corner to come back to today. Press and hold a day to see just that day, and tap the small arrow above the hours to go back to the week. Tap an event for its details or a task to open it, or drag right from the hours to pull out your tasks; swipe left on them to put them away. With the calendar closed, your list stays as you turn. Events come from the calendars switched on in My Calendars. In the pull-down calendar, events that run over several days, or past midnight, show as coloured bars; in iPhone's month view, every day has dots instead, in the colours of its items' lists.
+
+### How does the calendar work on iPad?
+
+In **Week**, swipe sideways to scroll smoothly through the days; the title shows the month and year. The calendar button shows today's date. While the calendar is open, the buttons for **Day**, **Week**, **Month** and **Year** come out beside it (the same icons as in its press-and-hold menu); tap the calendar button to hide the calendar and they go back into it. On iPhone, if they don't all fit, swipe them sideways for the rest. On iPhone Duo's side toolbar, two show at a time when space is short: scroll them for the others. You can also press and hold the calendar button to jump straight to a view, or choose **Agenda**. On iPhone, **Day** shows the day's timeline in place of the list: swipe for other days, tap the date for today, tap the small arrow above the hours to go back, or the calendar button to hide the calendar. On iPad and the iPhone Duo's inner display, **Show Calendar** puts the calendar beside your list in landscape and above it in portrait. There, **Month** runs on week after week as you scroll, with no gaps between months: a line in the app's color goes around this month, and a gray one separates the others. **Year** shows six months at a time and scrolls the same way; tap a day in it to open its month. In **Agenda** and a calendar's list, the list and Month scroll together: scroll the list and the month follows, scroll the month (or use its arrows) and the list goes there too. The arrows move back and forward; tap the title to come back to today. Every list has the calendar button: it shows all your tasks and events, with the list's own items bright and the rest dimmed (or everything bright, or only the list's own items: **Settings → Calendar Connect → Calendar View → In a List's Calendar**). Tap one of the list's own to jump to it and open it beside the list; tap a dimmed one to open it on its own. While a Smart List's or Multi-List's calendar is open, its tasks and events are listed under date headers, as in Agenda, and tapping a day scrolls the list to it. In a Multi-List, tap the calendar button and the two lists show as one beside (or under) the calendar; tap it again to go back to two lists. A list shown as columns becomes a list while its calendar is open, and its columns come back when you close it.
+
+On the Mac, the window has the same calendar as iPad: beside your list, or above it when the window is taller than it is wide. Opening a task moves the calendar aside if there isn't room for both. Scroll with two fingers, or use the arrows by the title. Right-click the calendar button for the same menu as press and hold. A small window shows the iPhone's calendar instead.
+
+### Can I put tasks without a date first?
+
+Yes, in a list that's showing date headers: a calendar's list, a Smart List or combined Multi-List with its calendar open, or a combined Multi-List with **Date Groups** on. Choose **Sort By → Undated Items First** in its options menu, and **No Date** moves above the days. Each device remembers it for each list.
 
 ### Why does Due Something ask for Calendar access?
 
-Only for Calendar Connect — reading events so you can import or sync them, and writing an event when you use **Add to Calendar** on a task or add a task to a list synced with a calendar you can write to. Decline it and everything else in the app works exactly as before.
-
-### How far ahead do the events go?
-
-Six months by default. Change it under **Import Options → Look Ahead**, anywhere from one month to a year. Events that have already passed are never offered. A synced calendar has its own setting, **How far in advance to sync**, in its list's List Info.
+To show your calendars' events beside your tasks, to keep the calendars you switch on in step with their lists in both directions, and to write events: ones you create with **New Event**, changes you make with **Edit Event**, and tasks you save in a calendar's list. Decline it and everything else in the app works exactly as before.
 
 ### What happens to a monthly task on the 31st?
 
@@ -327,33 +434,18 @@ A repeat you type into the title follows the same rule: typed in September, a mo
 
 The choice travels with the task, so it holds in Reminders, on your other devices, and if the task is archived and restored.
 
-### A repeating event became a repeating task. Can I get just one date?
-
-**Copy Repeat Rule** (in Import Options, on by default) gives a repeating event a repeating task. To take a single date instead, tap the event to expand it and pick the occurrence you want. If an event repeats in a way the app can't express, importing it makes a one-off task rather than a wrong repeat.
-
-### An event I imported isn't in the list any more
-
-**Hide Imported** (in Import Options, on by default) leaves out events you've already imported, so the list stays useful on your next visit. Switch it off to see them again, marked as imported.
-
-### Can an imported task come due before the event starts?
-
-Turn on **Notify Earlier** in Import Options, then set **Move Up Due Time By** — anything from 1 minute to 60 hours. The task falls due that far ahead of the event, so there's time to act on it. Your calendar isn't touched.
-
-- A repeating event carries the same head start into every occurrence.
-- All-day events are left alone. They have no time of day to bring forward, so their tasks fall due at your Default Due Time as usual.
-
 ### How do I know a task is connected to a calendar?
 
 A green calendar icon appears next to the task's title, on iPhone, iPad, Mac, and Apple Watch. It means one of two things:
 
-- The task came from a calendar event you imported. Its notes end with a line naming the calendar — _Imported from the "Work" calendar_ — underneath the event's own location and notes.
-- The task writes its own event, through **Add to Calendar** in the task editor.
+- The task is an event in a calendar you've switched on in My Calendars (tasks imported by earlier versions also have a line in their notes naming the calendar).
+- The task was given its own event by Add to Calendar in an earlier version.
 
 You can show only these tasks in any list — see _Can I narrow down what a list shows?_
 
 ### Can I put a task on my calendar?
 
-Yes. **Add to Calendar** in the task editor writes the task out as a calendar event, repeats included. **Settings → Calendar Connect → Add to Calendar Duration** sets how long that event runs when the task has no end time. A task with no time of day becomes an all-day event.
+Yes. Switch the calendar on in **My Calendars**, then save the task in that calendar's list (or move it there): once it has a due date it's on the calendar, repeats included, and it opens as **Edit Event**. Moving it to another list takes it off the calendar. **Settings → Calendar Connect → Calendar Defaults → Default Duration** sets how long the event runs when the task has no end time (and how long a New Event starts out). A task with no time of day becomes an all-day event.
 
 ### Reminders aren't syncing across my devices
 
@@ -375,12 +467,14 @@ Your tasks and lists already sync through Apple Reminders. Due Something's own e
 - Flags, Emergent marks, and muted alerts on tasks
 - Custom Snooze settings, snooze history, and location alerts on individual tasks
 - Whether a task has an alarm
-- Calendar events a task has written for itself, through Add to Calendar
+- Calendar events a task has written for itself (in a calendar's list, or from Add to Calendar in an earlier version)
 - Attachments
-- List icons, list type icons, hidden lists, sort order, list order, and manual task order
-- Sublists — their names, icons, and order, which tasks are in each, and whether a list (or All) shows them as columns
+- Tags, and which tasks have them
+- List icons, the type each list's icon shows, hidden lists, muted lists, which lists show in Agenda and the calendars, sort order, list order, and manual task order
+- Which lists and calendars you've marked Shared List
+- Sublists — their names, icons, and order, which tasks are in each, and whether a list, All or a Smart List shows as columns
 - Smart lists you've made, saved Multi-List layouts, list templates, and review reminders
-- Synced calendars' settings, and which event each task came from
+- The settings of calendars you've switched on, which event each task came from, and your Add or Skip answers
 - Your history of completed tasks
 - Recently Deleted, so you can restore a task from any device
 - Saved places for Snooze Location
@@ -395,14 +489,14 @@ Yes. Go to **Settings → iCloud Sync**.
 
 - **Sync this Device with iCloud** turns syncing on or off for the device you're holding. When it's off, that device keeps everything it has and stops sending or receiving changes; turn it back on to catch up.
 - **Sync Now** checks for changes from your other devices straight away, and shows when this device last checked.
-- The switches below it choose which sections of Settings are kept the same on all your devices: Default View, Default List, Default Due Time, Notifications, Snooze, Widgets, Calendar Connect, Appearance, and Sounds & Haptics. Widgets and Sounds & Haptics start off, since they're about how one device shows and plays things. Turn a section off to let each device keep its own settings for it; turn it back on to share the settings of the device you turn it on from. These choices apply to all your devices.
+- The switches below it choose which sections of Settings are kept the same on all your devices: Default View, Default Lists, Default Due Time, Notifications, Snooze, Widgets, Calendar Connect, Appearance, and Sounds & Haptics. Widgets and Sounds & Haptics start off, since they're about how one device shows and plays things. Turn a section off to let each device keep its own settings for it; turn it back on to share the settings of the device you turn it on from. These choices apply to all your devices.
 - **Restore iCloud Sync Defaults** puts just these switches back to their defaults. It doesn't change your settings themselves.
 
 You can also switch Due Something off entirely under **Settings → \[Your Name\] → iCloud → Saved to iCloud** on iPhone and iPad, or **System Settings → \[Your Name\] → iCloud → Saved to iCloud** on the Mac. The app keeps working from its local data.
 
 ### How do I put the settings back to how they started?
 
-At the bottom of the app's Settings, tap **Restore Defaults** and confirm. It resets the app's settings to their original defaults: list names, icons, and colors; the default view; what the sidebar shows; hidden lists and list order; the default list; the default due time; notification and snooze settings; and sort preferences.
+At the bottom of the app's Settings, tap **Restore Defaults** and confirm. It resets the app's settings to their original defaults: list names, icons, and colors; the default view; what the sidebar shows; hidden lists and list order; the default lists for tasks and events; the default due time; notification and snooze settings; Calendar Connect's defaults; each list's Customize choices; and sort preferences. The calendars you've switched on stay on.
 
 Your reminder lists and tasks aren't touched. To reset only which settings sync between your devices, use **Restore iCloud Sync Defaults** in **Settings → iCloud Sync** instead.
 
@@ -413,6 +507,8 @@ If someone shares a list with you as view only, Due Something shows its tasks wi
 ### My list settings reset after I renamed a list
 
 Due Something keeps a list's icon, sort, and visibility with the list by its name, and carries them over when you rename it — in Due Something, in Reminders, or on another device. The one case it can't tell apart is two lists with the same name in the same account; the second one keeps its settings on each device separately. Give them different names to sync both.
+
+Deleting a list in Due Something clears its settings, so a new list with the same name starts fresh.
 
 ### What is the Shelf?
 
@@ -427,7 +523,7 @@ Yes. Choose **Create Template** from a list's options menu and it saves the list
 
 To use one, start a new list and pick the template under **List Type**; the tasks arrive with it.
 
-Manage them in **Settings → Tasks & Lists → List Templates**. You can rename a template's tasks, add and remove them, drag them into a different order, change their tags (the tag button beside a task, or type # and a tag's name in its title), and duplicate one. Templates sync across your devices.
+Manage them in **Settings → List: Tasks & Events → List Templates**. You can rename a template's tasks, add and remove them, drag them into a different order, change their tags (the tag button beside a task, or type # and a tag's name in its title), and duplicate one. Templates sync across your devices.
 
 A template is a snapshot, not a link — changing the list it came from doesn't change the template, and using a template doesn't tie the new list to it.
 
@@ -448,7 +544,7 @@ Review reminders sync across your devices through iCloud, along with when you la
 
 ### Can I show two lists at once?
 
-Yes, on iPad, Mac, and iPhone Duo. Open a list's options menu (the **…** button) and choose **Open Multi-List**, then pick the second list. They sit side by side in landscape and one above the other in portrait.
+Yes, on iPad, Mac, and iPhone Duo. Open a list's options menu (the **…** button) and choose **Open Multi-List**, then pick the second list. They sit side by side in landscape and one above the other in portrait, each on its own rounded background.
 
 - The list you're working in is the active one. Tap an inactive list's name to switch to it.
 - Tap the **active** list's name for a menu of everything you could put there instead. The list already open on the other side is greyed out, so you can't have the same one twice.
@@ -467,6 +563,10 @@ Reopen it any time from **Multi-List → Saved Layouts**. You can rename them, d
 If a list in a saved layout has since been deleted, opening it asks you which list to use instead rather than quietly picking one.
 
 Layouts sync across your devices.
+
+### Can a Multi-List show its tasks by day?
+
+Yes, when it's shown as one list, as on iPhone and the Duo's front display. Open its options menu (the **…** button) and turn on **Customize → Date Groups**: tasks and events go under a header for each day, in time order. It's off to start with, and each device remembers it for each Multi-List. With the calendar open the days are always there. With two lists side by side, each keeps its own arrangement.
 
 ### Can I make my own Smart List?
 
@@ -504,7 +604,7 @@ Sublists sync across your devices — their names, icons, order, which tasks are
 
 ### Can I see a list's sublists side by side?
 
-Yes. In a list (or a Smart List you've made) with sublists, open the options menu (the **…** button) and choose **Sublists → View as Columns**. The main list and each sublist become columns you scroll across, like a board:
+Yes. In a list (or a Smart List you've made) with sublists, open the options menu (the **…** button) and choose **View as Columns**. (A Smart List without sublists has a column for each list its tasks come from instead; drag a task to another column to move it to that list.) The main list and each sublist become columns you scroll across, like a board:
 
 - On iPhone, iPhone Duo held upright, and in Multi-List, each column fills the screen with the next one peeking in from the side. On iPad, Duo turned sideways, and the Mac, the columns sit side by side.
 - **Move a task to another sublist** by dragging it into that column. A line shows exactly where it will land — above a task, between two, or below the last — and an empty column lights up while the task is over it. Dropping on a column's name puts the task at the end of that column. Drag it into the main list's column to take it out of its sublist.
@@ -562,15 +662,21 @@ Open the lists drawer and tap **＋ List** at the bottom — the same on iPhone,
 
 ### Can the lists drawer close after I pick a list?
 
-Yes. On iPad and on iPhone Duo's inner display, the drawer stays open after you pick a list, so you can move between lists quickly. Tap the list you're already in, or tap outside the drawer, to close it. If you'd rather it close every time, turn on **Settings → Tasks & Lists → Auto Close Drawer**. The setting is per device. On iPhone and on Duo's front display the drawer always closes after a pick; on Duo the setting still appears there and applies when you unfold.
+Yes. On iPad and on iPhone Duo's inner display, the drawer stays open after you pick a list, so you can move between lists quickly. Tap the list you're already in, or tap outside the drawer, to close it. If you'd rather it close every time, turn on **Settings → List: Tasks & Events → Auto Close Drawer**. The setting is per device. On iPhone and on Duo's front display the drawer always closes after a pick; on Duo the setting still appears there and applies when you unfold.
 
 ### Can I give a list its own color?
 
 Yes — **Customize** in any list's options menu. **Header Color** colors the large title at the top, and **List Color** colors the list itself; each is remembered per list and you can set either, both, or neither. **Hide Header** lives in the same place.
 
-It's available in your own lists, in Agenda, Completed, Recently Deleted, and smart lists you've made. In lists that gather tasks from several places, a small dot in each task's source color shows where it came from.
+It's available in your own lists, in Agenda, Completed, Recently Deleted, and smart lists you've made. In lists that gather tasks from several places, with **List Color** off, each task's circle still shows its list's color; with **Task Circles** set to **Gray**, a small dot beside the title does instead.
 
 These are display choices on the device you make them on; they don't change the list in Reminders.
+
+### What happens when I hide a list?
+
+In **Settings → List: Tasks & Events → Hide or Show Lists**, turning a list off hides its tasks and events throughout Due Something: your lists, Agenda, the calendars, search, widgets, Apple Watch, and Siri and Shortcuts suggestions. They don't alert or count on the app's badge either. Nothing is deleted, they stay in Apple's Reminders and Calendar, and turning the list back on brings everything back. A task you delete still shows in Recently Deleted, and a shortcut already set to one of the list's tasks keeps working.
+
+**Lists in a Multi-List** are different. If a Multi-List you're showing includes the list, only the list's own row goes: its tasks and events still show, alert and count, and you can still add to it. You can do this from the Multi-List itself too: open its edit sheet and use the switches under **Also Show Separately**. If you then hide or delete the Multi-List, the list's tasks are hidden as well until you turn the list back on.
 
 ### Can I hide a list's name at the top of the screen?
 
@@ -583,6 +689,8 @@ This is entirely optional. It's only used to make it faster to set a location re
 ### I deleted a reminder by accident
 
 Open Due Something and check the **Recently Deleted** list — deleted reminders are kept there for 30 days before being permanently removed, so you should be able to restore it. Recently Deleted syncs, so a task deleted on your iPhone can be restored from your Mac, and restoring or permanently deleting it on one device removes it from the list on the others.
+
+Restoring a task from a calendar puts its event back in Calendar (a read-only calendar's event never left, and the task reconnects to it), and the task keeps its Notify Earlier time. A task from a repeating event comes back as a single event on its date; later dates you deleted with **Delete All Future** stay deleted.
 
 ### How do snooze suggestions work?
 
@@ -609,6 +717,10 @@ No. Due Something doesn't use accounts, logins, or developer-operated servers. E
 
 Long-press your Home Screen, tap **＋**, and search for Due Something. Long-press the widget and choose **Edit Widget** to pick which list it shows. Tapping a task's circle completes it right from the widget; the **＋** in the widget's corner starts a new task. One note: when you complete a repeating task from the widget, its next occurrence appears the next time you open the app.
 
+### Is there a widget for events?
+
+Yes. Due Something has two widgets: **Tasks** and **Events**. Events shows what's coming up on the calendars you've switched on with **Show Events**, in small, medium, large, and Lock Screen sizes. **Edit Widget** picks one calendar or **All Calendars** (the ones on in **Agenda Lists**). An event leaves once it's over. Tap one to open its list, or **＋** for New Event. A calendar set to **Turn Events into Tasks** shows in the Tasks widget instead, since its events are tasks.
+
 ### Can I snooze from the widget?
 
 Yes. Overdue tasks in the Home Screen widget show a snooze button. It pushes the task back by the duration in **Settings → Widgets → Snooze Duration** (10 minutes unless you change it).
@@ -632,6 +744,7 @@ Yes. It shows your Agenda tasks grouped the same way the iPhone does — Overdue
 - **Swipe a task to act on it.** Out of the box, swiping left completes it and swiping right snoozes it — see _Can I change what swiping does on my Watch?_ to set them to something else, including Delete, or turn one off.
 - **Tap the ＋** at the top to add a task by dictation, scribble, or the keyboard. What you say is read for dates and repeats exactly as typing it into the app would be.
 - Tasks arrive on the Watch through your iCloud account, the same as your other devices. Flags, Emergent marks, and snoozes you set elsewhere show up here too.
+- **Calendar events** show among your tasks with a colored bar, for calendars set to **Show Events**. Tap one for its details. Prefer tasks alone? On your iPhone, set **Settings → Apple Watch → Show** to **Tasks Only**.
 - A task in a list shared with you as view only can't be changed from the Watch, so its swipes are dimmed.
 
 ### I added a task on my Watch with my iPhone away. Will it still alert me?
@@ -695,6 +808,10 @@ Yes, in every pose.
 
 Folding to a screen too small for two lists keeps the one you were working in and closes the other. Unfold again and you can reopen it, or use a saved layout.
 
+### How do I search?
+
+Pull down on a list and hold, or press **⌘F** with a keyboard. Search looks through every visible list: tasks by title and notes, and events by name and place, as far ahead as each calendar's Sync Ahead. Open tasks and events come in date order, with completed tasks last. A repeating event shows once, at its next date. Tap a result to open it.
+
 ### Can I find tasks with Spotlight?
 
 Yes. Your open tasks appear in iPhone and Mac search. Tapping a result opens it in Due Something. The index lives only on your device.
@@ -720,9 +837,9 @@ Read-only lists don't accept drops.
 
 ### What are tags?
 
-The small icons after a task's title are tags. Due Something has eight **default tags** that a task gets by itself: **Alarm**, **Emergent**, **Flagged**, **Location**, **Repeating Task**, **Calendar**, **Links**, and **Attachments**. You can also make your own.
+The small icons after a task's title are tags. Due Something has nine **default tags** that a task gets by itself: **Alarm**, **Emergent**, **Flagged**, **Location**, **Repeating Task**, **Calendar**, **Reminder**, **Links**, and **Attachments**. **Reminder** marks tasks that didn't come from a calendar with a green checkmark, and is off until you switch it on. You can also make your own.
 
-- **Settings → Tasks & Lists → Tags** lists them all. Tap a tag to change its icon and colour (a default tag has **Reset to Default**). Switch one off to hide it on tasks and in **Filter by Tags**; tasks keep it. The icons here follow **Settings → Look & Feel → List Icon** (Colored Icon, Circle, or Square), as your lists do. Under **My Tags**, tap **New Tag** to make one, drag to reorder, and swipe to delete (it comes off every task).
+- **Settings → List: Tasks & Events → Tags** lists them all. Tap a tag to change its icon and colour (a default tag has **Reset to Default**). Switch one off to hide it on tasks and in **Filter by Tags**; tasks keep it. The icons here follow **Settings → Look & Feel → List Icon** (Colored Icon, Circle, or Square), as your lists do. Under **My Tags**, tap **New Tag** to make one, drag to reorder, and swipe to delete (it comes off every task).
 - **Adding tags to a task**: in the task's **Tags** row (above **Flag**), pick as many as you like, or make a new one with **New Tag…**. In a list that's shared with you as view only, you can still change a task's tags.
 - **Typing them**: in a new task's title (in the app or the share sheet), type **#** and a name, like "Pick up parcel #errands". As you type, your matching tags appear under the title; tap one to finish it, or **Create** to make a new one. When the task is saved the tag leaves the title and shows as its icon. A name that isn't a tag yet becomes one, with an icon picked to suit its name where one fits (a cart for #groceries, a briefcase for #work) and a colour of its own; change either in Tags. Tap the **✕** on a tag's chip to keep that word as text. Names are matched loosely, so #homeoffice finds "Home Office". A tag has to start with a letter, so "#2" stays as text.
 - **Where they show**: after a task's title, in its icon and colour, after the default tags. **Filter by Tags** in any list's menu lists every tag that's on, and **Smart Lists** can use them (see _Can I make my own Smart List?_).
@@ -752,7 +869,7 @@ Another shortcut while you're typing a title:
 
 Yes. Type "Call mom tomorrow at 9", "Pay rent on the 1st every month", or "Gym every Monday" and the date and repeat fill in as you type. A chip under the title shows what was read; tap its ✕ if those words weren't meant as a date (so "Watch Friday Night Lights" stays a title).
 
-Choose how it works in **Settings → Tasks & Lists → Dates in Titles**:
+Choose how it works in **Settings → List: Tasks & Events → Dates in Titles**:
 
 - **Use and Remove** — the date is set and its words come out of the title (the default).
 - **Use and Keep** — the date is set and the title stays exactly as you typed it.
@@ -762,11 +879,13 @@ The setting also covers the share sheet, Siri, Shortcuts, the Mac menu bar, and 
 
 ### Does Due Something work with Siri and Shortcuts?
 
-Yes. Try "Add a task to Due Something" or "What's overdue in Due Something" — phrases need to include the app's name. You can also snooze by voice: "Snooze my overdue tasks in Due Something for 30 minutes", "Snooze everything in Due Something", or "Snooze a task in Due Something", which asks you which task and how long. The Shortcuts app has the full set of actions (add, search, snooze, batch snooze, and more) for building your own automations.
+Yes. Try "Add a task to Due Something" or "What's overdue in Due Something" — phrases need to include the app's name. You can also snooze by voice: "Snooze my overdue tasks in Due Something for 30 minutes", "Snooze everything in Due Something", or "Snooze a task in Due Something", which asks you which task and how long. Ask "What's on my agenda in Due Something" to hear today's tasks and events together, or say "What do I have tomorrow in Due Something"; "Next 7 Days" works too. Searching finds both as well. Siri can add tags to a task too. The Shortcuts app has the full set of actions (add, agenda, search, snooze, batch snooze, and more) for building your own automations.
+
+Deleting a task that's a Calendar event: Siri asks first and says it's deleted from Calendar too. Shortcuts' **Delete Task** leaves the event in Calendar unless you turn on **Also Delete Calendar Event** in the action, since a shortcut can run with nobody there to answer. On Apple Watch, deleting one asks **Delete Event?** first. A repeating event loses just that occurrence.
 
 ### Does Due Something have keyboard shortcuts?
 
-On the Mac, and on iPad with a keyboard: **⌘N** new task, **⌘⇧N** new list, **⌘F** search, **⌘1** Overview and **⌘2** through **⌘5** the smart lists, **⌘⇧K** complete the selected tasks, and **⌘⌫** delete them. In the task editor, **⌘↩** saves and **Esc** cancels. On the Mac, the View menu also has **⌘+**, **⌘−**, and **⌘0** to make the text bigger, smaller, or actual size.
+On the Mac, and on iPad with a keyboard: **⌘N** new task, **⌘⇧N** new list, **⌘F** search, **⌘1** Agenda and **⌘2** through **⌘5** the smart lists, **⌘⇧K** complete the selected tasks, and **⌘⌫** delete them. In the task editor, **⌘↩** saves and **Esc** cancels. On the Mac, the View menu also has **⌘+**, **⌘−**, and **⌘0** to make the text bigger, smaller, or actual size.
 
 ### Does Due Something work with VoiceOver and other accessibility features?
 
@@ -793,3 +912,4 @@ When reporting an issue, it helps to include:
 ## Privacy
 
 Curious about what data Due Something accesses and how it's handled? See our [Privacy Policy](https://asterisksomething.github.io/due-privacypolicy/).
+
