@@ -213,9 +213,9 @@ If the first task can't be saved — an empty title, a permission still to grant
 
 ### Can I put a new task aside while I check something?
 
-Yes. On iPhone and iPad, swipe New Task down (or tap **X** and choose **Minimize**) and it shrinks into a small bar at the bottom of the screen with its title. Look through your lists, then tap the bar and it opens again exactly as you left it. To throw it away, tap **✕** on the bar or swipe the bar sideways; either way it asks first.
+Yes. On iPhone and iPad, swipe New Task or New Event down (or tap **X** and choose **Minimize**) and it shrinks into a small bar at the bottom of the screen with its title. Look through your lists, then tap the bar and it opens again exactly as you left it. To throw it away, tap **✕** on the bar or swipe the bar sideways; either way it asks first.
 
-You can minimize several. They stack on top of each other like a rolodex; swipe up or down on the stack to flip through them. They stay on your device, even after you close the app, until you save or discard them. An empty New Task just closes.
+You can minimize several. They stack on top of each other like a rolodex; swipe up or down on the stack to flip through them. They stay on your device, even after you close the app, until you save or discard them. An empty New Task or New Event just closes.
 
 On a Mac, New Task opens in its own window, so you can drag it wherever you like and keep using your lists behind it.
 
@@ -252,6 +252,7 @@ To show the calendar above your tasks, click **•••** and choose **Day**, *
 All of it is under **Settings → Mac Only**:
 
 - **Menu Bar Item** turns it on and off.
+- **Menu Bar Icon** is the **Checkmark**, **Today's Date** (a calendar page that changes each day) or the **App Icon**.
 - **Show Menubar Window** sets a keyboard shortcut that opens it from any app.
 - **Start at Login** opens Due Something when you log in.
 - **Hide Mac App in Dock** keeps the app running in the menu bar alone, with no Dock icon. It needs the menu bar item switched on, since that becomes the only way back in.
@@ -322,7 +323,11 @@ Tap an event to see it, then the pencil to change it; the change goes straight t
 
 ### Do calendars I switch on show on my other devices?
 
-Yes, once each device can see the calendar. Switch a calendar on in one place and, with iCloud Sync on, Due Something switches it on everywhere. The first time, a new iPhone, iPad or Mac asks for access to your calendars; choose **Allow Full Access**. The calendar's account also has to be set up on that device, under the same name. If it's missing, add it in **System Settings → Internet Accounts** on the Mac, or in the Calendar settings on iPhone and iPad.
+Yes, once each device can see the calendar. Switch a calendar on in one place and, with iCloud Sync on, Due Something switches it on everywhere. The first time, a new iPhone, iPad or Mac asks for access to your calendars; choose **Allow Full Access**. The calendar's account also has to be set up on that device, under the same name. If it's missing, add it in **System Settings → Internet Accounts** on the Mac, or in the Calendar settings on iPhone and iPad. Until then the calendar's list there says **Calendar Not on This Mac** (or iPhone, or iPad).
+
+If a device has two calendars with the same name in the same account, the list may ask **Which Calendar Is This?** Tap the right one; the next event in each is shown to tell them apart.
+
+Calendars you've subscribed to work the same way: each device reads them from its own Calendar app. Keep the subscription in iCloud and it's on all of them.
 
 ### Can I change what swiping an event does?
 
@@ -370,7 +375,7 @@ Yes. Open Agenda's options menu (the **…** button) and choose **List Info**: *
 
 ### Can I hide shared lists in Agenda?
 
-Yes. Open Agenda's options menu (the **…** button) and choose **Hide Shared** to see your own schedule by itself. It leaves out every list and calendar with **Shared List** on, from Agenda, its calendar and its count. **Show Shared** brings them back. It's there once you've marked a list or calendar as shared, and each device remembers its own choice. Alerts, the app icon's badge, widgets, Apple Watch and Siri aren't affected.
+Yes. Open Agenda's options menu (the **…** button) and choose **Hide Shared** to see your own schedule by itself. It leaves out every list and calendar with **Shared List** on, from Agenda, its calendar and its count. **Show Shared** brings them back. On the Mac it's also in the menu bar window's **•••** menu, and changes both. It's there once you've marked a list or calendar as shared, and each device remembers its own choice. Alerts, the app icon's badge, widgets, Apple Watch and Siri aren't affected.
 
 ### How does syncing with a calendar work?
 
@@ -402,6 +407,8 @@ Yes. In **New Task**, slide to **Event** at the top. Type something like "Lunch 
 To make an all-day event that runs several days, switch on **All-Day** and set **Ends** to its last day.
 
 Tap an event, in a list or in the calendar views, to change it with **Edit Event**.
+
+If you delete an event, **Undo** stays on screen for about five seconds. The event leaves Calendar once that's gone, or when you leave the app.
 
 ### Can I see my week as a timeline?
 
@@ -546,8 +553,9 @@ Review reminders sync across your devices through iCloud, along with when you la
 
 Yes, on iPad, Mac, and iPhone Duo. Open a list's options menu (the **…** button) and choose **Open Multi-List**, then pick the second list. They sit side by side in landscape and one above the other in portrait, each on its own rounded background.
 
+- Lists turned off in **Hide or Show Lists** aren't offered. Turn one on there to pick it.
 - The list you're working in is the active one. Tap an inactive list's name to switch to it.
-- Tap the **active** list's name for a menu of everything you could put there instead. The list already open on the other side is greyed out, so you can't have the same one twice.
+- Tap the **active** list's name for a menu of the lists you could put there instead. The list already open on the other side is greyed out, so you can't have the same one twice.
 - The **✕** next to the active name closes that list and keeps the other.
 - **Select** works across both at once — choose tasks on either side and the bar acts on all of them. A selected task that leaves view, say because it was completed on another device while completed tasks are hidden, drops out of the selection, so the bar only ever acts on what you can see.
 - Drag a task from one list to the other to move it — see _Can I drag tasks to reorder or move them?_
@@ -885,7 +893,7 @@ Deleting a task that's a Calendar event: Siri asks first and says it's deleted f
 
 ### Does Due Something have keyboard shortcuts?
 
-On the Mac, and on iPad with a keyboard: **⌘N** new task, **⌘⇧N** new list, **⌘F** search, **⌘1** Agenda and **⌘2** through **⌘5** the smart lists, **⌘⇧K** complete the selected tasks, and **⌘⌫** delete them. In the task editor, **⌘↩** saves and **Esc** cancels. On the Mac, the View menu also has **⌘+**, **⌘−**, and **⌘0** to make the text bigger, smaller, or actual size.
+On the Mac, and on iPad with a keyboard: **⌘N** new task, **⌘⇧N** new list, **⌘F** search, **⌘1** Agenda and **⌘2** through **⌘5** the smart lists, **⌘⇧K** complete the selected tasks, and **⌘⌫** delete them. In the task editor, **⌘↩** saves and **Esc** cancels. On the Mac, the View menu also has **⌘+**, **⌘−**, and **⌘0** to make the text bigger, smaller, or actual size, in your lists and the sidebar.
 
 ### Does Due Something work with VoiceOver and other accessibility features?
 
@@ -912,4 +920,3 @@ When reporting an issue, it helps to include:
 ## Privacy
 
 Curious about what data Due Something accesses and how it's handled? See our [Privacy Policy](https://asterisksomething.github.io/due-privacypolicy/).
-
